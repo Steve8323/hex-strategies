@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hex · The pairing strategy</title>
+<style>
+*{box-sizing:border-box}body{color:#202937;background:#f6f5ef;margin:0;font:16px system-ui,sans-serif}main{max-width:1110px;margin:0 auto;padding:36px 28px}header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid #c5cbc9;padding-bottom:20px}h1{font:normal 39px Georgia,serif;margin:0 auto 0 0;letter-spacing:-1px}h2{font-weight:530;font-size:22px;margin:14px 0 8px}p{line-height:1.55}label,small{font-size:13px;color:#505b64}button,select{font:inherit;color:inherit;padding:10px 15px;background:white;border-radius:7px;border:1px solid #b5bfbd;cursor:pointer}button:disabled{opacity:.42;cursor:default}section{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:36px;align-items:center;padding:26px 0}svg{width:100%;max-height:70vh;overflow:visible;font:13px system-ui;touch-action:manipulation}svg text{text-anchor:middle;user-select:none;pointer-events:none}svg path.free{cursor:pointer;fill:#fffefa;stroke:#bbc6c9;stroke-width:1.4px}svg path.free:hover,svg path.free:focus{fill:#ffdfd4;stroke:#b54b32;stroke-width:2;outline:none}.blue{color:#185897}.red{color:#b13b2d}#status{font-size:21px;margin:0;font-weight:600}#status:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:currentColor;margin-right:9px}aside{background:#fffefa;border:1px solid #d4dad8;border-radius:14px;padding:23px}.buttons{display:flex;gap:8px;margin-top:15px}table{width:100%;border-collapse:collapse;font:14px ui-monospace,monospace}td,th{text-align:left;border-bottom:1px solid #e4e6e4;padding:6px}th{font-size:12px;letter-spacing:.04em}details{line-height:1.55;border-top:1px solid #c5cbc9;padding:16px 0;max-width:100%}summary{cursor:pointer;font-weight:550}#info{font-size:14px;color:#4b5760}#last{font-variant-numeric:tabular-nums}#branches{color:#425269;font-size:14px}
+@media(max-width:740px){main{padding:21px 15px}h1{font-size:31px}section{display:block;padding:12px 0}svg{max-height:50vh}aside{padding:15px}#last{margin:7px 0}td,th{padding:4px}}
+</style>
+<main>
+<header><h1>Hex with 18 reply rules</h1><small>6 × 6 · No swap</small></header>
+<p>Play <b class="red">Red</b> from left to right. <b class="blue">Blue</b> moves first and connects the top and bottom. Try <b>d4</b> to see the only reply that takes Blue a second decision.</p>
+<section>
+<div><svg id="board" role="group" aria-label="Hex board"></svg><p id="info"></p></div>
+<aside><div id="status" role="status"></div><p id="last"></p><div id="branches"></div>
+<h2>Moves</h2>
+<table><thead><tr><th>Turn</th><th class="blue">Blue</th><th class="red">Red</th></tr></thead><tbody id="log"></tbody></table>
+<div class="buttons"><button id="undo">Undo turn</button><button id="reset">Start over</button></div>
+</aside>
+</section>
+<details><summary>How the pairs win</summary>
+<p>After the opening, Blue picks a rule from a short table based on your move. If you take d4 first, Blue takes c4 and chooses the rule after your next move. Each letter then marks two free cells. Take either one and Blue takes the other. When you play outside the remaining pairs, Blue can take any free cell.</p>
+<p>Every left-to-right route either hits a Blue stone or contains both cells of a pair. You can never own both cells, so you cannot finish a Red route. A full board always has a crossing. Blue must therefore connect, possibly before the board fills.</p>
+<p>The numbers on stones show each player's turn. <a href="card.md">Read all 18 rules</a>.</p>
+</details></main>
+<script id="proofs" type="application/json">[[[[0,1,6,7,11,12,13,16,17,18,19,20,23,24,25,30],21,[[2,3],[4,5],[8,10],[9,14],[22,27],[26,28],[29,33],[31,32],[34,35]]],[[22,27,28,29,33,34,35],26,[[0,1],[2,6],[3,13],[4,5],[7,12],[8,10],[9,14],[20,21],[31,32]]],[[32],21,[[2,3],[4,5],[8,10],[9,14],[20,26],[22,27],[25,28],[29,33],[30,31],[34,35]]],[[2,8,14],27,[[3,4],[5,9],[10,11],[16,17],[20,21],[22,23],[25,26],[28,29],[30,31],[32,33],[34,35]]],[[4,5,10,26],8,[[0,1],[2,3],[6,7],[9,14],[12,13],[16,21],[18,20],[19,24],[22,25],[23,28],[27,29],[30,31],[32,33],[34,35]]],[[3],25,[[0,1],[2,6],[4,5],[7,10],[8,13],[9,12],[14,18],[16,21],[19,24],[20,22],[23,28],[26,32],[27,29],[30,31],[34,35]]],[[9],20,[[0,1],[2,3],[4,5],[6,8],[7,12],[10,13],[14,19],[16,21],[17,22],[23,26],[25,27],[28,29],[30,31],[32,33],[34,35]]],[[31],22,[[0,1],[2,3],[4,5],[6,7],[8,10],[9,12],[13,18],[14,19],[16,21],[20,30],[23,28],[24,25],[27,29],[32,33],[34,35]]]],[[[0,1,6,7,11,12,13,16,17,18,22,23,27,28,29,33,34,35],24,[[2,3],[4,8],[5,14],[9,10],[19,32],[25,26],[30,31]]],[[19,24],22,[[2,3],[4,5],[8,10],[9,14],[23,28],[25,26],[27,32],[29,33],[30,31],[34,35]]],[[5],22,[[0,1],[2,3],[4,8],[6,10],[7,12],[9,13],[14,19],[16,25],[23,28],[26,27],[29,32],[30,31],[34,35]]],[[9,25,30],26,[[0,1],[2,3],[4,5],[6,8],[7,12],[10,13],[14,19],[16,27],[17,22],[23,31],[28,29],[32,33],[34,35]]],[[26],22,[[0,1],[2,6],[3,7],[4,5],[8,13],[9,10],[14,19],[16,25],[23,28],[27,29],[30,31],[32,33],[34,35]]],[[32],22,[[0,1],[2,6],[3,7],[4,5],[8,13],[9,10],[14,19],[16,26],[23,28],[25,29],[27,31],[30,33],[34,35]]],[[2,8],27,[[0,1],[3,4],[5,6],[7,12],[9,13],[10,11],[14,19],[16,17],[22,23],[25,26],[28,29],[30,31],[32,33],[34,35]]],[[3],24,[[0,1],[2,6],[4,5],[7,10],[8,13],[9,12],[14,18],[16,30],[17,31],[19,25],[22,26],[23,32],[27,28],[29,33],[34,35]]],[[4,10],8,[[0,1],[2,3],[5,12],[6,7],[9,14],[11,13],[16,24],[17,22],[18,19],[23,28],[25,26],[27,32],[29,33],[30,31],[34,35]]],[[14,31],30,[[0,1],[2,6],[3,12],[4,18],[5,24],[7,8],[9,13],[10,19],[11,16],[17,25],[22,23],[26,29],[27,28],[32,33],[34,35]]]]]</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s), data=JSON.parse($("proofs").textContent);
+const n=6, all=Array.from({length:36},(_,i)=>i);
+let redMoves=[],end=false;
+function coord(i){return 'abcdef'[i%6]+(1+Math.floor(i/6))}
+function walk(){
+ let original=[],blue=[15],used=new Set(blue),pairs=null,rule='',action='';
+ for (const r of redMoves){
+  if(used.has(r))throw Error('cell occupied');
+  used.add(r);
+  let y;
+  if(pairs===null){
+   if(blue.length===1 && r===21){
+     y=20;action='Special reply';
+   }else{
+     let t=blue.length===1?0:1;
+     const row=data[t].findIndex(([xs])=>xs.includes(r));
+     if(row<0)throw Error('rule missing');
+     [,y,pairs]=data[t][row];
+     original=pairs;rule='Rule '+(1+row+(t?data[0].length:0));
+     action='Table move';
+   }
+  }else{
+    const ab=pairs.find(pair=>pair.includes(r));
+    if(ab){
+      y=ab.find(v=>v!==r);action='Answered '+coord(r)+' with its mate';
+    }else{
+      y=all.find(i=>!used.has(i)&&!pairs.some(a=>a.includes(i)))??all.find(i=>!used.has(i));
+      action='Spare move';
+    }
+  }
+  if(y===undefined || used.has(y))throw Error('illegal reply');
+  used.add(y);blue.push(y);
+  if(pairs!==null)pairs=pairs.filter(a=>!a.some(i=>used.has(i)));
+ }
+ const tags={};
+ if(pairs!==null)pairs.forEach(ab=>tags[ab[0]]=tags[ab[1]]='ABCDEFGHIJKLMNOP'[original.indexOf(ab)]);
+ return {blue,tags,pairs,rule,action}
+}
+function crossing(blue){
+ let start=blue.filter(v=>v<n), paths=start.map(v=>[v]),seen=new Set(start);
+ for(let i=0;i<paths.length;i++){
+  const path=paths[i],v=path[path.length-1];
+  if(v>=n*(n-1))return path;
+  for(let w of blue){
+   const x=Math.floor(v/n)-Math.floor(w/n), y=v%n-w%n;
+   if(!seen.has(w)&&Math.max(Math.abs(x),Math.abs(y),Math.abs(x+y))===1){
+    paths.push(path.concat([w]));seen.add(w)
+   }
+  }
+ }
+ return []
+}
+function move(i){
+ let b=walk().blue;
+ if(!end&&!b.includes(i)&&!redMoves.includes(i)){redMoves.push(i);draw()}
+}
+function draw(){
+ const {blue,tags,pairs,rule,action}=walk(),path=crossing(blue),last=blue[blue.length-1];end=path.length!==0;
+ const r=28,sx=r*Math.sqrt(3),sy=1.5*r,w=1.5*(n-1)*sx+112,h=sy*(n-1)+128;
+ const cx=(i)=>56+sx*((i%n)+Math.floor(i/n)/2),cy=(i)=>64+Math.floor(i/n)*sy;
+ const shape=Array.from({length:6},(_,j)=>{let a=(2*j-1)*Math.PI/6;return (j?"L":"M")+(r-1.8)*Math.cos(a)+" "+(r-1.8)*Math.sin(a)}).join(" ")+" Z";
+ let html="";
+ const navy="#195da3",red="#be4634";
+ const label=(x,y,t,c)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'">'+t+'</text>';
+ for(let j=0;j<n;j++){
+  html+=label(cx(j),cy(j)-37,'abcdef'[j],navy)+label(cx((n-1)*n+j),cy((n-1)*n+j)+46,'abcdef'[j],navy);
+  html+=label(cx(j*n)-39,cy(j*n)+4,j+1,red)+label(cx(j*n+n-1)+39,cy(j*n)+4,j+1,red);
+ }
+ for(let i=0;i<n*n;i++){
+   let a=blue.indexOf(i),b=redMoves.indexOf(i),used=a>=0||b>=0;
+   const tag=used?(a>=0?"Blue":"Red"):"Vacant";
+   html+='<g transform="translate('+cx(i)+' '+cy(i)+')"><path d="'+shape+'" fill="'+(a>=0?navy:b>=0?red:"#fffefa")+'" aria-label="'+tag+' '+coord(i)+'"';
+   if(!used&&!end)html+=' class="free" data-index="'+i+'" tabindex="0" role="button"';
+   html+='><title>'+tag+' · '+coord(i)+'</title></path>';
+   if(used)html+=label(0,5,Math.max(a,b)+1,"white");
+   else if(tags[i]&&!end)html+=label(0,5,tags[i],"#18726b");
+   if(i===last&&!end||path.includes(i))html+='<circle r="16" fill="none" stroke="#fff2a8" stroke-width="2" pointer-events="none"/>';
+   html+='</g>'
+ }
+ $("board").setAttribute("viewBox","0 0 "+w+" "+h);$("board").innerHTML=html;
+ document.querySelectorAll(".free").forEach(el=>{
+  el.onclick=()=>move(Number(el.dataset.index));
+  el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();el.onclick()}}
+ });
+ $("status").className=end?"blue":"red";$("status").textContent=end?"Blue connected both edges":"Your move";
+ $("last").textContent=(blue.length===1?"Blue opened at ":"Blue replied at ")+coord(last)+". "+(end?"The highlighted path uses "+path.length+" cells.":"Choose any open cell.");
+ $("branches").textContent=end?"Blue used "+blue.length+" turns.":pairs===null?(blue.length===1?"Blue can commit to pairs after 34 of 35 replies.":"Blue will choose the pairs after your next move."):rule+" · "+action+" · "+pairs.length+" pairs left";
+ $("info").textContent=pairs===null?"Columns a–f, rows 1–6. Select a vacant cell to play.":end?"The highlighted cells connect top to bottom.":"Matching letters mark pairs. Play either cell and Blue takes its mate.";
+ $("log").innerHTML=blue.map((i,k)=>'<tr><td>'+(k+1)+'</td><td class="blue">'+coord(i)+'</td><td class="red">'+(k<redMoves.length?coord(redMoves[k]):"–")+'</td></tr>').join("");
+ $("undo").disabled=$("reset").disabled=redMoves.length===0
+}
+$("reset").onclick=()=>{redMoves=[];draw()};$("undo").onclick=()=>{redMoves.pop();draw()};
+draw();
+</script></html>

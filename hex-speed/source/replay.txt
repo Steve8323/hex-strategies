@@ -1,0 +1,50 @@
+5x5 verified leaves 1126
+5x5-short verified leaves 1222
+5x5 confirmed. Fastest win 7. Shortest guarantee 6, requiring 8 turns.
+5 5 nodes 1893 leaves 1126 worst moves 7 longest shortest path 7 opening 12
+5 5 nodes 2068 leaves 1222 worst moves 8 longest shortest path 6 opening 12
+6 6 nodes 301196 leaves 178790 worst moves 10 longest shortest path 8 opening 15
+5x5 leaves 1126, worst moves 7, longest shortest 7, longest inclusion-minimal 7
+5x5 leaves 1222, worst moves 8, longest shortest 6, longest inclusion-minimal 6
+6x6 leaves 178790, worst moves 10, longest shortest 8, longest inclusion-minimal 8
+Blue cap 6, 3232 leaves, 0 earlier connections
+Blue cap 8, 15067 leaves, 0 earlier connections
+Blue cap 9, 15740 leaves, 0 earlier connections
+Red stops cap 7, 6166 cache misses
+Red stops cap 8, 6503 cache misses
+PASS. [3,3] optimal at 6. [3,2] needs 8. [2,3] needs 9.
+Deny 5 5 7 path cap 6 272 106
+Lower bound passed 18066
+Deny 6 6 9 path cap 9 9343 848
+Lower bound passed 10966726
+5x5, 13 Blue stones, path cap 5, 48 targets, 2821 states
+5x5, 7 Blue stones, path cap 6, 106 targets, 7085 states
+Blue  0 Red 10 short win=0 total states=100184
+Blue  1 Red 10 short win=0 total states=196167
+Blue  2 Red 10 short win=0 total states=311034
+Blue  3 Red 10 short win=0 total states=358780
+Blue  4 Red 10 short win=0 total states=398272
+Blue  5 Red 25 short win=0 total states=613368
+Blue  6 Red 10 short win=0 total states=710904
+Blue  7 Red 10 short win=0 total states=830218
+Blue  8 Red 10 short win=0 total states=904896
+Blue  9 Red 25 short win=0 total states=975754
+Blue 10 Red 15 short win=0 total states=2835467
+Blue 11 Red 25 short win=0 total states=2955292
+Blue 12 Red 10 short win=0 total states=3045055
+Blue 13 Red 10 short win=0 total states=3117384
+Blue 14 Red 25 short win=0 total states=3166904
+Blue 15 Red 10 short win=0 total states=3221872
+Blue 16 Red 10 short win=0 total states=3345685
+Blue 17 Red 10 short win=0 total states=3481011
+PASS every opening can be held above seven
+5x5 in 7 limit 7 paths=164 nodes=3286 win=1
+5x5 in 8 limit 6 paths=106 nodes=21314 win=1
+6x6 in 10 limit 8 paths=560 nodes=7543687 win=1
+5 5 nodes 1893 leaves 1126 worst moves 7 longest shortest path 7 opening 12
+5 5 nodes 2068 leaves 1222 worst moves 8 longest shortest path 6 opening 12
+6 6 nodes 301196 leaves 178790 worst moves 10 longest shortest path 8 opening 15
+12 6 1202 CacheInfo(hits=2911, misses=4294, maxsize=9500, currsize=4294)
+7 8 2641 CacheInfo(hits=8946, misses=12262, maxsize=9500, currsize=9500)
+11 9 2679 CacheInfo(hits=14326, misses=18020, maxsize=9500, currsize=9500)
+All regenerated trees match

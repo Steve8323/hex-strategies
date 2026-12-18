@@ -1,0 +1,29 @@
+187 finite cut checks passed
+Pattern counts by size [8]
+4 rows, 2 positions passed
+Pattern counts by size [16, 24]
+5 rows, 101 positions passed
+Pattern counts by size [32, 64, 112]
+6 rows, 27,619 positions passed, 66,603 Blue cache misses
+7 templates 64
+8 templates 160
+9 templates 320
+cases 33379 nodes 2629007
+Matched 211 second replies
+Deny 5 6 6 path cap 6 372 146
+Lower bound passed 4107
+Deny 6 7 8 path cap 8 4293 758
+Lower bound passed 2519433
+7x9 in 10 limit 10 paths=5084 nodes=39592801 win=0
+5 6 nodes 1602 leaves 947 worst moves 7 longest shortest path 6 opening 10
+5 7 nodes 1011 leaves 606 worst moves 6 longest shortest path 6 opening 17
+6 7 nodes 72423 leaves 43112 worst moves 9 longest shortest path 8 opening 17
+6 8 nodes 35095 leaves 21011 worst moves 8 longest shortest path 8 opening 20
+7 10 nodes 2275130 leaves 1363730 worst moves 10 longest shortest path 10 opening 26
+5x6 in 7 limit 6 paths=146 nodes=4152 win=1
+5x7 in 6 limit 6 paths=186 nodes=1435 win=1
+6x7 in 9 limit 8 paths=758 nodes=930262 win=1
+6x8 in 8 limit 8 paths=966 nodes=92912 win=1
+won after 10330725
+7x10 in 10 limit 10 paths=6188 nodes=23643663 win=1
+All regenerated trees match

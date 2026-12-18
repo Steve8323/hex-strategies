@@ -1,0 +1,32 @@
+Printed card, 8+10 rules. Connected endpoint selections 267392
+Printed card, JSON, and browser payload agree
+Missing-pair mutation rejected ('no Blue connection', [0, 1, 6, 7, 11, 12, 13, 16, 17, 18, 19, 20, 23, 24, 25, 30], 21, (4, 8, 14, 22, 26, 29, 31, 34))
+Fixed pairing 2 opening 1 pairs 1
+Fixed pairing 3 opening 4 pairs 4
+Fixed pairing 4 opening 6 pairs 7
+Fixed pairing 5 opening 12 pairs 10
+One Red reply rules out all 34 answers for each opening, 18 representatives, 3695703 matching nodes
+6x6 matching table verified on 3848 minimal paths, 34 direct and 33 follow-up cases, 18 rules
+Viewer logic with display stubs 18 rules 67 games 1356 mate checks 986 spare moves
+Solver cadical195
+n = 1 winning fixed-pair openings [0]
+n = 2 winning fixed-pair openings [1, 2]
+n = 3 winning fixed-pair openings [2, 3, 4, 5, 6]
+n = 4 winning fixed-pair openings [6, 9]
+n = 5 winning fixed-pair openings [7, 8, 11, 12, 13, 16, 17]
+6x6 path clauses 3848
+All 67 supplied branches are satisfiable with precisely the listed pairs.
+No immediate matching for any 6x6 opening
+36 openings, each with an obstructing Red reply. All 1224 second moves excluded.
+All 67 supplied branches are satisfiable with precisely the listed pairs.
+Solver glucose42
+n = 1 winning fixed-pair openings [0]
+n = 2 winning fixed-pair openings [1, 2]
+n = 3 winning fixed-pair openings [2, 3, 4, 5, 6]
+n = 4 winning fixed-pair openings [6, 9]
+n = 5 winning fixed-pair openings [7, 8, 11, 12, 13, 16, 17]
+6x6 path clauses 3848
+All 67 supplied branches are satisfiable with precisely the listed pairs.
+No immediate matching for any 6x6 opening
+36 openings, each with an obstructing Red reply. All 1224 second moves excluded.
+All 67 supplied branches are satisfiable with precisely the listed pairs.

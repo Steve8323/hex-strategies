@@ -1,0 +1,16 @@
+# Hex
+
+Steven Hou · December 18, 2026 · Strategy certificates
+
+On 5×5, Blue can win in seven turns. Guaranteeing a path of six stones takes eight turns. On 6×6, one policy meets both optimal bounds.
+
+[Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/hex-speed) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
+
+Run the following from this directory. See the paper for dependencies, optional checks and any additional proof steps.
+
+```sh
+cd source &&
+python3 -BS replay.py
+```
+
+AI-assisted research preprint. Internal verification only. See the repository license for reuse.
