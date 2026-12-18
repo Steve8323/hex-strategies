@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Strategy certificates
 
-Ten Blue moves suffice exactly when the board is at least ten columns wide. Packing these defenses gives a lower bound for every square size.
+On seven-row Hex with no swap, first player Blue can force a top-to-bottom win within ten Blue turns exactly when the width is at least ten, and never within nine.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/hex-strips) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 

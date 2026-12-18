@@ -2,7 +2,7 @@
 
 Steven Hou · December 18, 2026 · Playable certificate
 
-Open at d3. After 34 of the 35 possible replies, Blue can commit to fixed pairs on turn two. Red can force Blue to wait until turn three under this rule.
+In 6×6 Hex without swap, Blue opening d3 can always announce a fixed winning list of cell pairs by its third turn, and Red can prevent any such list on turn two.
 
 [Paper](paper.md) · [PDF](paper.pdf) · [Website](https://stevehou.com/work/game-theory/2026-12-18/hex) · [Code and data](source/) · [Suite index](https://github.com/Steve8323/game-theory-suite)
 
